@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0168-excel-sheet-column-title) |
 | [0204-count-primes](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0204-count-primes) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0136-single-number) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0151-reverse-words-in-a-string) |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2596-check-knight-tour-configuration](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/2596-check-knight-tour-configuration) |
