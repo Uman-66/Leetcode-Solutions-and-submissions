@@ -373,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0101-symmetric-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0101-symmetric-tree) |
 | [0200-number-of-islands](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0200-number-of-islands) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0994-rotting-oranges) |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0101-symmetric-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0144-binary-tree-preorder-traversal) |
@@ -488,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0100-same-tree) |
+| [0101-symmetric-tree](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0101-symmetric-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Uman-66/Leetcode-Solutions-and-submissions/tree/master/0144-binary-tree-preorder-traversal) |
